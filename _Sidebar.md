@@ -1,6 +1,6 @@
 [Home](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki)
 
-- [観測手順]
+- [観測手順](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測手順)
   1. [観測の準備](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測の準備)
   2. [パソコンのセットアップ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/パソコンのセットアップ)
   3. [IDLセッティング](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/IDLセッティング)
