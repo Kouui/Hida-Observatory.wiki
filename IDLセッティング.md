@@ -7,6 +7,8 @@
 ## monitor (slit jaw)
 ***
 
+(SSWidl)をクリックする
+
 
 
 
