@@ -153,6 +153,6 @@ IDL> .r hsp
 
 　　押すと、回転波長板が回り始める。
 
+***
 
-
-
+[previous step](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/パソコンのセットアップ)  　　　　　　　　 [next step](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測開始)
