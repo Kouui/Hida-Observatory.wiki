@@ -7,9 +7,6 @@
 2. [ライン組み合わせ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/ライン組み合わせ)
 3. ... ...
 
-## space2
-***
-
 ### 必要なアップデート
 ***
 
