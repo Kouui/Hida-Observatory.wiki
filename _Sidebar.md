@@ -7,4 +7,4 @@
   4. [観測開始](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測開始)
   5. [観測終了](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測終了)
 
-- [ターゲット＠波長　組み合わせ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/ライン組み合わせ)
+- [ライン組み合わせ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/ライン組み合わせ)
