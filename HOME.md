@@ -12,7 +12,7 @@ Domeless Solar Telescope
 
 Solar Magnetic Activity Research Telescope
 
-## 必要なアップデート
+#### 必要なアップデート
 ***
 
 1. 観測手順の説明写真を加えること
@@ -20,7 +20,7 @@ Solar Magnetic Activity Research Telescope
 2. ライン組み合わせを書き込む
 
 
-### 色んなリンク
+#### 色んなリンク
 ***
 
 - [Markdownの書き方](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
