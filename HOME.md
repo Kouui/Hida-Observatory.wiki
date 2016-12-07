@@ -5,17 +5,22 @@ Domeless Solar Telescope
 
 1. [観測手順](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測手順)
 2. [ライン組み合わせ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/ライン組み合わせ)
-3. ... ...
+3. [IQUVの作り方](#)
 
 ## SMART
 ***
 
 Solar Magnetic Activity Research Telescope
 
-1. [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
-2. [観測終了手順](#)
-3. [データ後処理手順](#)
-4. [filament eruption](#)
+- [当番のやり方](#)
+
+  1. [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
+  2. [観測終了手順](#)
+  3. [データ後処理手順](#)
+
+- [イベント解析](#)
+
+  1. [filament eruption](#)
 
 #### 必要なアップデート
 ***
@@ -23,6 +28,8 @@ Solar Magnetic Activity Research Telescope
 1. 観測手順の説明写真を加えること
 
 2. ライン組み合わせを書き込む
+
+3. などなど... ...時間がないんです！！
 
 
 #### 色んなリンク
