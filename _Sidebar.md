@@ -1,9 +1,10 @@
-[Home](https://github.com/Kouui/Hida-Observatory/wiki)
+[to Homepage](https://github.com/Kouui/Hida-Observatory/wiki)
 
-** Domeless Solar Telescope (DST) Horizontal spectro-polarimeter
+## Domeless Solar Telescope (DST) Horizontal spectro-polarimeter
 ***
 
 - [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
+
   1. [観測の準備](https://github.com/Kouui/Hida-Observatory/wiki/観測の準備)
   2. [パソコンのセットアップ](https://github.com/Kouui/Hida-Observatory/wiki/パソコンのセットアップ)
   3. [IDLセッティング](https://github.com/Kouui/Hida-Observatory/wiki/IDLセッティング)
@@ -11,13 +12,18 @@
   5. [観測終了](https://github.com/Kouui/Hida-Observatory/wiki/観測終了)
 
 - [ライン組み合わせ](https://github.com/Kouui/Hida-Observatory/wiki/ライン組み合わせ)
+  
+  1. [sunspot](#)
+  2. [filament](#)
+  3. [prominence](#)
 
-** Solar Magnetic Activity Telescope (SMART)
+## Solar Magnetic Activity Telescope (SMART)
 ***
 
 - [観測手順](#)
-1. [T1](#)
-2. [T2(未完成)](#)
-3. [T3](#)
-4. [T4](#)
+
+  1. [T1](#)
+  2. [T2(未完成)](#)
+  3. [T3](#)
+  4. [T4](#)
 
