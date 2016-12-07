@@ -9,7 +9,7 @@
 7. PC7で、スタート横一つ目の`アイコン[SMART望遠鏡コントロールソフト]をクリック` --> `[システムPCリンクモード]を選択`
 8. PC7で、スタート横二つ目の`アイコン[観測ソフト]をクリック` --> `[観測モード]を選択`
 
-     望遠鏡全体をコントロールする GUI が表示される。
+     望遠鏡全体をコントロールする GUI が表示される
 
 9. 原点復帰
   ```
@@ -36,8 +36,69 @@
   - リモートのデスクトップで、アイコン[T1観測ソフトSDDI]をダブルクリック（30秒以上かかる）
   ```
 
-  もしこの時点で、太陽まだ昇ってなかったら、T3の????を先に実行してもいい。
+  もしこの時点で、太陽まだ昇ってなかったら、T3の????を先に実行してもいい
 
 13. 太陽導入
+  ```
+  Equatorial telescope block の[pointing]をクリック
+  ```
+  Solar DECが止まったら、導入完了
 
+14. shabar start: 
+  ```
+  スタート横三つ目のアイコン[hshabar.bat]をクリック --> [start]をクリック
+  ```
+  ソフト、時間、sharbar が同時に見えるように、ソフトの位置を調整
 
+15. PC7で T1 の蓋を開ける：`T1 block の[open]をクリック`
+
+  T1-status-openが水色点灯になったらOK 
+
+16. t1-room のリモートの T1観測ソフト で、
+  ```
+  preview
+  ```
+  をとってみる。太陽が視野内にあることを確認（ない場合はマニュアルに参考してください）
+
+17. t1-room のリモートの T1観測ソフト で、
+  ```
+  AutoTracking の[ON]を選択
+
+  Auto Run の[ON]を選択
+
+  exposure が 2 msecになることを確認
+
+  sequence の[start]をクリック
+  ```
+  15秒 cadence、73波長点で撮っていきましょう！
+
+18. t1-room のローカルで、
+  ```
+  デスクトップのアイコン[smart_live_sddi.bat]を実行 --> [start]をクリック
+  ```
+  これで、smart_live 用の fits と event_check 用の jpeg が smartftp に転送される
+
+19. smartftp の idlh で
+  ```
+  IDL> smart_live
+  ```
+
+20. 別の idlh で
+  ```
+  IDL> live_event_ck
+  ```
+  をやると、秘密キーが聞かれる。`smartftp 隣の紙に書いてあるパスワードを入力し --> enter を押す`
+
+21. **天気 & シーイングの良い時に（観測中のいつでもいい）** hinode pointing を実行
+  ```
+  IDL> hinode_pointing
+  ```
+  SMART LIVE の homepage で確認
+  - [http://www.hida.kyoto-u.ac.jp/SMART/SDDI](http://www.hida.kyoto-u.ac.jp/SMART/SDDI)
+  - [http://www.hida.kyoto-u.ac.jp/SMART/live](http://www.hida.kyoto-u.ac.jp/SMART/live)
+
+***
+
+これで、T1は観測し始めた。**臨機応変的に T1 & T3 のフォーカスを調整し、画像を綺麗にしましょう！**
+
+次に、[T3 を立ち上げましょう](https://github.com/Kouui/Hida-Observatory/wiki/t3)
