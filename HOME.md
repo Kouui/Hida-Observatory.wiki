@@ -12,9 +12,9 @@ Domeless Solar Telescope
 
 Solar Magnetic Activity Research Telescope
 
-- [当番のやり方](#)
+- [当番のやり方](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
 
-  1. [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
+  1. [観測手順](#)
   2. [観測終了手順](#)
   3. [データ後処理手順](#)
 
