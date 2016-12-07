@@ -1,14 +1,19 @@
-## Welcome to the Hida-Obsvertary wiki!
+# Welcome to the Hida-Obsvertary wiki!
 ***
 
-## Domeless Solar Telescope (DST) Horizontal spectro-polarimeter
+## DST Horizontal spectro-polarimeter
+***
+
+Domeless Solar Telescope
 
 1. [観測手順](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測手順)
 2. [ライン組み合わせ](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/ライン組み合わせ)
 3. ... ...
 
-## Solar Magnetic Activity Research Telescope (SMART)
+## SMART
 ***
+
+Solar Magnetic Activity Research Telescope
 
 ## 必要なアップデート
 ***
