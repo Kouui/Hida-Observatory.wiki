@@ -23,8 +23,7 @@
 
 - [観測手順](#)
 
-  1. [T1](#)
+  1. [T1-SDDI](https://github.com/Kouui/Hida-Observatory/wiki/t1-sddi)
   2. [T2(未完成)](#)
   3. [T3](#)
   4. [T4](#)
-
