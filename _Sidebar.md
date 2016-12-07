@@ -1,6 +1,6 @@
 [to Homepage](https://github.com/Kouui/Hida-Observatory/wiki)
 
-## DST Horizontal spectro-polarimeter
+DST Horizontal spectro-polarimeter
 ***
 
 - [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
@@ -17,7 +17,7 @@
   2. [filament](#)
   3. [prominence](#)
 
-## SMART
+SMART
 ***
 
 - [観測手順](#)
