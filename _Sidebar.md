@@ -21,22 +21,4 @@
 
 - [IQUVの作り方](#)
 
-##### SMART
-***
 
-- [当番のやり方](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
-
-  - [観測手順](#)
-
-    1. [T1-SDDI](https://github.com/Kouui/Hida-Observatory/wiki/t1-sddi)
-    2. [T2(未完成)](#)
-    3. [T3](#)
-    4. [T4](#)
-
-  - [観測終了手順](#)
-
-  - [データ後処理手順](#)
-
-- [イベント解析](#)
-
-  - [filament eruption](#)
