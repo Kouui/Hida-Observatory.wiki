@@ -1,6 +1,3 @@
-# Welcome to the Hida-Obsvertary wiki!
-***
-
 ## DST Horizontal spectro-polarimeter
 ***
 
