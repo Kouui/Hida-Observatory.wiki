@@ -15,8 +15,10 @@
 IDL> .r progui
 ```
 
-- 画像を見てみる
+- preview
 > prev: [start] をクリック
+
+    これから画像を微調整するときの monitor になるので、まだ preview を stop しなくていい。
 
 - 露出は臨機応変で決める。他のカメラと特に揃えなくてもいい。
 > exp: 50,000 usec --> enterを押す
@@ -42,9 +44,10 @@ IDL> .r xeva640_obs
 ```
 
 - preview
+
 > [Preview] をクリック --> 出てきたwindowの [START] をクリック  --> 同じwindowで `どこか` をクリック
 
-　　しばらく待つと、カメラの温度は 260K まで下がる。できたら、同じwindowの [EXIT] をクリック
+　　しばらく待つと、カメラの温度は 260K まで下がる。画像をこれから微調整するので、まだ preview を exit しなくていい。できたら、同じwindowの [EXIT] をクリック
 
 - 露出。スペクトルを撮るカメラ同士の間に露出を揃える必要はある。
 > exp: 200,000 usec --> enterを押す
@@ -83,7 +86,9 @@ IDL> .r hsp_sub
 ```
 
 - preview
-> [Preview] をクリック --> 出てきたwindowで `どこか` をクリック
+> [Preview start] をクリック --> 出てきたwindowで `どこか` をクリック
+
+    exitするには、[preview stop]をクリックすればいい。画像をこれから微調整するので、まだ preview を exit しなくていい。
 
 - 露出。スペクトルを撮るカメラ同士の間に露出を揃える必要はある。
 > exp: 200,000 usec --> enterを押す
@@ -92,9 +97,7 @@ IDL> .r hsp_sub
 > gain: 0  --> enterを押す
 
 - binning。prominence光量足りないので、binxとbinyを`4`にしたほうがいい。光球の場合は`1`
->binx: 4  --> enterを押す
-
->biny: 4  --> enterを押す
+> binx: 4  --> enterを押す; biny: 4  --> enterを押す
 
 - 同期を確保するための待つ時間（臨機応変）
 > Waiting: 1 sec  --> enterを押す
@@ -124,7 +127,9 @@ IDL> .r hsp
 ```
 
 - preview
-> [Preview] をクリック --> 出てきたwindowで `どこか` をクリック
+> [Preview　start] をクリック --> 出てきたwindowで `どこか` をクリック
+
+    exitするには、[preview stop]をクリックすればいい。画像をこれから微調整するので、まだ preview を exit しなくていい。
 
 - 露出。スペクトルを撮るカメラ同士の間に露出を揃える必要はある。
 > exp: 200,000 usec --> enterを押す
@@ -133,9 +138,7 @@ IDL> .r hsp
 > gain: 0  --> enterを押す
 
 - binning。prominence光量足りないので、binxとbinyを`4`にしたほうがいい。光球の場合は`1`
->binx: 4  --> enterを押す
-
->biny: 4  --> enterを押す
+> binx: 4  --> enterを押す; biny: 4  --> enterを押す
 
 - 同期を確保するための待つ時間；親だから要らない
 
@@ -155,7 +158,9 @@ IDL> .r hsp
 > Period of rotating wave plate: 10  --> enterを押す
 
 　　押すと、回転波長板が回り始める。
+***
 
+パソコンのカメラ preview を全部 stop あるいは exit して、[観測開始](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測開始)に入る。
 ***
 
 [previous step](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/パソコンのセットアップ)  　　　　　　　　 [next step](https://github.com/Kouui/Hida-Horizontal-Spectro-Polarimeter/wiki/観測開始)
