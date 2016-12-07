@@ -24,7 +24,7 @@
 ##### SMART
 ***
 
-- [当番](#)
+- [当番](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
 
   - [観測手順](#)
 
@@ -40,4 +40,3 @@
 - [イベント解析](#)
 
   - [filament eruption](#)
-
