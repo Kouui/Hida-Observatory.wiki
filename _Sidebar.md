@@ -7,7 +7,7 @@
 - [観測手順](https://github.com/Kouui/Hida-Observatory/wiki/観測手順)
 
   1. [観測の準備](https://github.com/Kouui/Hida-Observatory/wiki/観測の準備)
-  2. [パソコンのセットアップ](https://github.com/Kouui/Hida-Observatory/wiki/パソコンのセットアップ)
+  2. [パソコンとカメラのセットアップ](https://github.com/Kouui/Hida-Observatory/wiki/パソコンとカメラのセットアップ)
   3. [IDLセッティング](https://github.com/Kouui/Hida-Observatory/wiki/IDLセッティング)
   4. [観測開始](https://github.com/Kouui/Hida-Observatory/wiki/観測開始)
   5. [キャリブレーション、フラット、ダーク](#)
